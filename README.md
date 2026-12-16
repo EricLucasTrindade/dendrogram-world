@@ -1,4 +1,4 @@
-# Dinosaur World — roster setembro 2026
+# Dendrogram World — roster setembro 2026
 
 Backend Spring Boot + frontend React (cladograma circular).
 
@@ -20,7 +20,7 @@ Espelha a estrutura do `viagem-legal`: JPA + PostgreSQL + variáveis de ambiente
 
 ## Subir o banco
 
-Na pasta `dinosaur-world`:
+Na pasta `dendrogram-world` (raiz do repositório, com `docker-compose.yml`):
 
 ```bash
 docker compose up -d
@@ -30,7 +30,7 @@ Porta do host: **5545** (não usa 5432 nem a 5544 do `viagem-legal`).
 
 ## IntelliJ
 
-1. `File` → `Open` → pasta `dinosaur-world/backend` (ou a raiz, marcando o `pom.xml`).
+1. `File` → `Open` → pasta `dendrogram-world/backend` (ou a raiz do repositório, marcando o `pom.xml`).
 2. `Run` → `Edit Configurations` → `Spring Boot` → `DinosaurWorldApplication`.
 3. Aba **Environment variables**:
 
@@ -76,7 +76,7 @@ O `Dockerfile` tem dois andares: Maven compila com Java 25 e o andar final só l
 
 ```bash
 cd backend
-docker build -t dinosaur-world-api .
+docker build -t dendrogram-world-api .
 ```
 
 Não dependa da versão Java do provedor. O PostgreSQL de produção é outro serviço, não a porta 5545 local. Senha fica fora do Git.

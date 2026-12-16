@@ -1,0 +1,8 @@
+Status;Descrição;English
+BR;Residente ou migrante reprodutivo (com evidências de reprodução no país disponíveis);Breeding resident
+VI;Visitante sazonal não reprodutivo do sul (S), norte (N), leste (E) ou oeste (W);Regular non-breeding visitor from the South (S), North (N), East (E) or West (W)
+VA;Vagante do sul (S), norte (N), leste (E) ou oeste (W), ou sem uma direção de origem definida;Vagrant from the South (S), North (N), East (E) or West (W), or from an unspecified direction
+#;Status assumido, mas não confirmado;Status assumed but not confirmed
+En;Espécie endêmica do Brasil;Endemic species
+Ex;Espécie extinta no país (ou extinta na natureza);Extinct in the country (at least in the wild)
+In;Espécie introduzida;Introduced species

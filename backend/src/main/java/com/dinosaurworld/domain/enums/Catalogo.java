@@ -10,7 +10,11 @@ public enum Catalogo {
     PTEROSAURIA,
     SAUROPTERYGIA,
     MOSASAURIA,
-    ICTIOSSAUROMORPHA;
+    ICTIOSSAUROMORPHA,
+    /** Aves atuais do Brasil. Fora de ramos(): não entra na raiz Sauropsida. */
+    AVES_BRASIL,
+    /** Abelhas nativas sem ferrão do Brasil. Fora de ramos(): não entra na raiz Sauropsida. */
+    ABELHAS_BRASIL;
 
     /**
      * Ramos gravados na tabela. Sauropsida fica de fora — não tem seed próprio.
@@ -26,8 +30,8 @@ public enum Catalogo {
     }
 
     /**
-     * Raiz no CSV dos répteis. Nulo em Sauropsida e nos dinossauros —
-     * o loader ignora quem devolve nulo.
+     * Nome da raiz gravada. Nulo em Sauropsida e nos dinossauros.
+     * O loader de répteis só cria raiz se o CSV dele tiver linhas desse catálogo.
      */
     public String nomeRaiz() {
         if (this == PTEROSAURIA) {
@@ -41,6 +45,12 @@ public enum Catalogo {
         }
         if (this == ICTIOSSAUROMORPHA) {
             return "Ichthyosauromorpha";
+        }
+        if (this == AVES_BRASIL) {
+            return "Aves";
+        }
+        if (this == ABELHAS_BRASIL) {
+            return "Meliponini";
         }
         return null;
     }

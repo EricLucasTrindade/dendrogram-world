@@ -40,7 +40,28 @@ import { tocarAbrir, tocarClique, tocarFechar } from "@/lib/tocarClique";
 import { useAmbiente } from "@/lib/useAmbiente";
 import type { Dieta, StatusRoster, TaxonNode } from "@/lib/types";
 
-export function ArvorePage() {
+export type MundoCatalogo = "sauropsida" | "aves" | "abelhas";
+
+function catalogoDoMundo(mundo: MundoCatalogo): string {
+  if (mundo === "aves") {
+    return "AVES_BRASIL";
+  }
+  if (mundo === "abelhas") {
+    return "ABELHAS_BRASIL";
+  }
+  return CATALOGO_SAUROPSIDA;
+}
+
+function eMundoVivo(mundo: MundoCatalogo): boolean {
+  return mundo === "aves" || mundo === "abelhas";
+}
+
+type Props = {
+  mundo: MundoCatalogo;
+  onInicio: () => void;
+};
+
+export function ArvorePage({ mundo, onInicio }: Props) {
   const [floresta, setFloresta] = useState<TaxonNode | null>(null);
   const [abertos, setAbertos] = useState<Set<number>>(new Set());
   const [erro, setErro] = useState<string | null>(null);
@@ -48,7 +69,8 @@ export function ArvorePage() {
   const [fichaAberta, setFichaAberta] = useState(false);
   const [busca, setBusca] = useState("");
   const [filtro, setFiltro] = useState<StatusRoster | "ALL">("ALL");
-  const [catalogoAtivo, setCatalogoAtivo] = useState(CATALOGO_SAUROPSIDA);
+  const catalogoInicial = catalogoDoMundo(mundo);
+  const [catalogoAtivo, setCatalogoAtivo] = useState(catalogoInicial);
   const [filtroPais, setFiltroPais] = useState<string | "ALL">("ALL");
   const [filtroContinente, setFiltroContinente] = useState<Continente | "ALL">("ALL");
   const [filtroDieta, setFiltroDieta] = useState<Dieta | "ALL">("ALL");
@@ -65,7 +87,7 @@ export function ArvorePage() {
     setFichaAberta(false);
     setBusca("");
     setVisivelPorPai(new Map());
-    buscarArvore(CATALOGO_SAUROPSIDA)
+    buscarArvore(catalogoInicial)
       .then((lista) => {
         if (!vivo) {
           return;
@@ -73,7 +95,7 @@ export function ArvorePage() {
         const completa = envolverRaiz(lista);
         setFloresta(completa);
         setAbertos(new Set([completa.id]));
-        setCatalogoAtivo(CATALOGO_SAUROPSIDA);
+        setCatalogoAtivo(catalogoInicial);
       })
       .catch((e: unknown) => {
         if (!vivo) {
@@ -85,7 +107,7 @@ export function ArvorePage() {
     return () => {
       vivo = false;
     };
-  }, []);
+  }, [catalogoInicial]);
 
   const raiz = floresta;
 
@@ -178,6 +200,13 @@ export function ArvorePage() {
     setSelecionado(null);
   }, []);
 
+  const marcarRamo = (id: number) => {
+    if (eMundoVivo(mundo) || !floresta) {
+      return;
+    }
+    setCatalogoAtivo(catalogoPorNomeRaiz(ramoQueContem(floresta, id).nome));
+  };
+
   const focarCatalogo = (catalogoId: string) => {
     if (!floresta) {
       return;
@@ -185,6 +214,12 @@ export function ArvorePage() {
     setSelecionado(null);
     setFichaAberta(false);
     setVisivelPorPai(new Map());
+    if (eMundoVivo(mundo)) {
+      setCatalogoAtivo(catalogoInicial);
+      setAbertos(new Set([floresta.id]));
+      setGeracao((g) => g + 1);
+      return;
+    }
     setCatalogoAtivo(catalogoId);
     if (catalogoId === CATALOGO_SAUROPSIDA) {
       setAbertos(new Set([floresta.id]));
@@ -235,22 +270,18 @@ export function ArvorePage() {
         });
       } else {
         tocarAbrir();
-        if (floresta) {
-          setCatalogoAtivo(catalogoPorNomeRaiz(ramoQueContem(floresta, original.id).nome));
-        }
+        marcarRamo(original.id);
       }
       const seguinte = abertosParaVer(raiz, original.id, !jaAberto);
       setAbertos(seguinte);
-      if (jaAberto && seguinte.size <= 1) {
+      if (!eMundoVivo(mundo) && jaAberto && seguinte.size <= 1) {
         setCatalogoAtivo(CATALOGO_SAUROPSIDA);
       }
       fecharFicha();
       return;
     }
     tocarClique();
-    if (floresta) {
-      setCatalogoAtivo(catalogoPorNomeRaiz(ramoQueContem(floresta, original.id).nome));
-    }
+    marcarRamo(original.id);
     setAbertos(abertosParaVer(raiz, original.id, false));
     mostrarFicha(original);
   };
@@ -263,7 +294,7 @@ export function ArvorePage() {
     if (!original) {
       return;
     }
-    setCatalogoAtivo(catalogoPorNomeRaiz(ramoQueContem(floresta, id).nome));
+    marcarRamo(id);
     setVisivelPorPai((prev) => revelarAte(floresta, id, prev));
     const abrirClado = original.filhos.length > 0;
     setAbertos(abertosParaVer(floresta, id, abrirClado));
@@ -279,13 +310,13 @@ export function ArvorePage() {
     if (!floresta) {
       return;
     }
-    setCatalogoAtivo(catalogoPorNomeRaiz(ramoQueContem(floresta, id).nome));
+    marcarRamo(id);
     setAbertos(abertosParaVer(floresta, id, true));
     fecharFicha();
   };
 
   const resetarRaiz = () => {
-    focarCatalogo(CATALOGO_SAUROPSIDA);
+    focarCatalogo(catalogoInicial);
   };
 
   const aoContinente = (continente: Continente | "ALL") => {
@@ -341,6 +372,15 @@ export function ArvorePage() {
             onSelect={aoClicar}
           />
           <TreeToolbar
+            titulo={
+              mundo === "aves"
+                ? t("catalogoAves")
+                : mundo === "abelhas"
+                  ? t("catalogoAbelhas")
+                  : "Dendrogram World🄯"
+            }
+            onInicio={onInicio}
+            ocultarGrupos={eMundoVivo(mundo)}
             busca={busca}
             onBusca={setBusca}
             sugestoes={sugestoes}
@@ -375,6 +415,8 @@ export function ArvorePage() {
               onClose={fecharFicha}
               onExited={aoSairFicha}
               onSelect={aoClicar}
+              fontesAves={mundo === "aves"}
+              fontesAbelhas={mundo === "abelhas"}
             />
           )}
         </>

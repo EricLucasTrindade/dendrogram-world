@@ -74,7 +74,10 @@ public class FichaEnrichment implements ApplicationRunner {
             boolean dinossauro = taxon.getCatalogo() == null
                     || taxon.getCatalogo() == Catalogo.DINOSAUROMORPHA;
             boolean mudou = false;
-            if (taxon.getDieta() == null) {
+            boolean catalogoVivo = taxon.getCatalogo() == Catalogo.AVES_BRASIL
+                    || taxon.getCatalogo() == Catalogo.ABELHAS_BRASIL;
+            // Dieta por clado é do roster fóssil. Ave tem dieta própria no seed (AVONET); abelha fica sem.
+            if (!catalogoVivo && taxon.getDieta() == null) {
                 Dieta dieta = DietaPorClado.inferir(taxon, porId);
                 if (dieta == null) {
                     dieta = herdarDieta(taxon, porId);
@@ -85,7 +88,9 @@ public class FichaEnrichment implements ApplicationRunner {
                     mudou = true;
                 }
             }
-            if (taxon.getPaisCodigo() == null) {
+            // O CSV de países é de dinossauros/répteis. Homônimo não pode
+            // gravar localidade fóssil numa ave ou abelha.
+            if (!catalogoVivo && taxon.getPaisCodigo() == null) {
                 PaisDescoberta pais = paises.buscar(taxon.getNome());
                 if (pais == null) {
                     pais = herdarPais(taxon, porId);

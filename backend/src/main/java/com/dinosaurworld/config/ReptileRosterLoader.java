@@ -64,8 +64,22 @@ public class ReptileRosterLoader implements ApplicationRunner {
             if (catalogo.nomeRaiz() == null) {
                 continue;
             }
+            // Aves (e qualquer catálogo futuro) têm CSV próprio.
+            // Sem esta guarda, nasceria uma raiz vazia só porque nomeRaiz() existe.
+            if (!temLinha(catalogo, linhas)) {
+                continue;
+            }
             carregar(catalogo, linhas);
         }
+    }
+
+    private static boolean temLinha(Catalogo catalogo, List<ReptileCsv.Linha> linhas) {
+        for (ReptileCsv.Linha linha : linhas) {
+            if (linha.catalogo() == catalogo) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private void carregar(Catalogo catalogo, List<ReptileCsv.Linha> todas) {

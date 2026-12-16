@@ -1,6 +1,6 @@
 spring:
   application:
-    name: dinosaur-world
+    name: dendrogram-world
 
   datasource:
     # Porta 5545: o container mapeia 5545->5432 para não colidir com

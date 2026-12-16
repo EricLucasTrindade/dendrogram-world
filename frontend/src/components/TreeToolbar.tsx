@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ChevronDown, Volume2, VolumeX } from "lucide-react";
+import { ChevronDown, Menu, Volume2, VolumeX, X } from "lucide-react";
 import { IconeDieta, bandeiraUrl } from "@/components/FichaIcones";
 import {
   DIETAS,
@@ -13,6 +13,9 @@ import { cn } from "@/lib/utils";
 export type PaisFiltro = { codigo: string; nome: string };
 
 type Props = {
+  titulo: string;
+  onInicio: () => void;
+  ocultarGrupos?: boolean;
   busca: string;
   onBusca: (valor: string) => void;
   sugestoes: { id: number; nome: string }[];
@@ -73,6 +76,9 @@ const ROTULO_CONTINENTE: Record<Continente, keyof Textos> = {
 };
 
 export function TreeToolbar({
+  titulo,
+  onInicio,
+  ocultarGrupos = false,
   busca,
   onBusca,
   sugestoes,
@@ -99,16 +105,49 @@ export function TreeToolbar({
   onSom,
 }: Props) {
   const { t } = useIdioma();
+  const [menuAberto, setMenuAberto] = useState(false);
+
+  useEffect(() => {
+    if (!menuAberto) {
+      return;
+    }
+    const tecla = (ev: KeyboardEvent) => {
+      if (ev.key === "Escape") {
+        setMenuAberto(false);
+      }
+    };
+    window.addEventListener("keydown", tecla);
+    return () => window.removeEventListener("keydown", tecla);
+  }, [menuAberto]);
+
+  const escolherGenero = (id: number) => {
+    onEscolher(id);
+    setMenuAberto(false);
+  };
+
+  const limparFiltros = () => {
+    onLimpar();
+    setMenuAberto(false);
+  };
+
   return (
     <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex flex-col gap-3 p-4 md:flex-row md:items-start md:justify-between">
-      <div>
+      <div className="flex min-w-0 flex-1 items-start justify-between gap-2 md:block md:flex-none">
+        <div className="min-w-0">
         <h1 className="font-serif text-xl tracking-wide text-stone-800 italic">
-          Sauro World🄯
+          {titulo}
         </h1>
         <p className="text-xs text-stone-500">
           {t("dicaMapa")}
         </p>
         <div className="pointer-events-auto mt-2 flex flex-wrap items-center gap-1 text-xs">
+          <button
+            type="button"
+            onClick={onInicio}
+            className="rounded-full border border-stone-300 bg-white/90 px-2 py-0.5 text-stone-600 hover:border-stone-800"
+          >
+            {t("voltarInicio")}
+          </button>
           <button
             type="button"
             onClick={onRaiz}
@@ -134,9 +173,24 @@ export function TreeToolbar({
             </span>
           ))}
         </div>
+        </div>
+        <button
+          type="button"
+          className="pointer-events-auto shrink-0 rounded-md border border-stone-300 bg-white/90 p-2 text-stone-700 shadow-sm hover:border-stone-800 md:hidden"
+          aria-expanded={menuAberto}
+          aria-label={menuAberto ? t("menuFechar") : t("menuAbrir")}
+          onClick={() => setMenuAberto((v) => !v)}
+        >
+          {menuAberto ? <X size={20} /> : <Menu size={20} />}
+        </button>
       </div>
 
-      <div className="pointer-events-auto w-full max-w-sm space-y-2">
+      <div
+        className={cn(
+          "pointer-events-auto w-full max-w-sm space-y-2",
+          menuAberto ? "block" : "hidden md:block",
+        )}
+      >
         <div className="relative">
           <input
             value={busca}
@@ -151,7 +205,7 @@ export function TreeToolbar({
                   <button
                     type="button"
                     className="w-full px-3 py-1.5 text-left hover:bg-stone-100"
-                    onClick={() => onEscolher(s.id)}
+                    onClick={() => escolherGenero(s.id)}
                   >
                     {s.nome}
                   </button>
@@ -160,6 +214,7 @@ export function TreeToolbar({
             </ul>
           )}
         </div>
+        {!ocultarGrupos && (
         <label className="block">
           <span className="sr-only">{t("filtroCatalogo")}</span>
           <select
@@ -174,6 +229,7 @@ export function TreeToolbar({
             ))}
           </select>
         </label>
+        )}
         <div className="flex flex-wrap items-center gap-1">
           {FILTROS.map((f) => (
             <button
@@ -294,7 +350,7 @@ export function TreeToolbar({
           </p>
           <button
             type="button"
-            onClick={onLimpar}
+            onClick={limparFiltros}
             disabled={!filtrosAtivos}
             className={cn(
               "rounded-full border px-2.5 py-0.5 text-xs",

@@ -1,3 +1,4 @@
+import { publicoUrl } from "@/lib/api";
 import {
   CATALOGO_SAUROPSIDA,
   FUNDO_SAUROPSIDA,
@@ -23,7 +24,7 @@ const resolvido = new Map<string, string>();
 const precarregado = new Set<string>();
 
 function urlsDoBase(base: string): string[] {
-  return EXTENSOES.map((ext) => `/fundos/${base}${ext}`);
+  return EXTENSOES.map((ext) => publicoUrl(`/fundos/${base}${ext}`));
 }
 
 export function candidatosFundo(catalogo: string): string[] {

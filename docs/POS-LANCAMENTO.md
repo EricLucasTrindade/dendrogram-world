@@ -1,6 +1,6 @@
 # Relatório — melhorias e atualizações pós-lançamento
 
-**Projeto:** Dinosaur World  
+**Projeto:** Dendrogram World  
 **Escopo:** o que fazer **depois** de publicar o repositório no GitHub no estado atual.  
 **Princípio:** estabilidade primeiro. Uma fase de cada vez. Sem CMS, sem biblioteca nova, sem reabrir a regra de negócio da árvore.
 
@@ -79,7 +79,7 @@ Objetivo: o repositório público espelha o que roda no IntelliJ hoje.
    DB_PASSWORD=dinosaurworld
    ```
 
-2. Banco: na pasta `dinosaur-world/`:
+2. Banco: na raiz do repositório `dendrogram-world/`:
 
    ```bash
    docker compose up -d
@@ -142,7 +142,7 @@ Build:
 ```bash
 cd backend
 mvn -DskipTests package
-docker build -t dinosaur-world-api .
+docker build -t dendrogram-world-api .
 ```
 
 O PostgreSQL de produção é **outro** volume/serviço, não a porta 5545 do `docker-compose.yml` local. Guarde senha fora do Git.
@@ -475,6 +475,9 @@ O log do `FichaEnrichment` já lista gênero sem dieta/país. Depois do lançame
 5. **`VITE_API_URL` errada no build** — o site aponta para localhost ou para Pages. Rebuild obrigatório se a URL da API mudar.
 6. **Seed CSV mal exportado** — gêneros a menos, `LEAVING` sem origem, duplicata. Comparar contagens antes de aposentar o Java.
 7. **Filtro servlet (`OncePerRequestFilter`)** — já quebrou a compilação. Interceptor MVC.
+8. **Coluna `taxon.estados` (aves)** — com `validate`, a API não sobe num banco criado antes dela. Antes de publicar essa versão, rodar no banco de produção:
+   `ALTER TABLE taxon ADD COLUMN IF NOT EXISTS estados varchar(100);`
+   Na subida seguinte, o `AvesSeedSync` preenche dieta e estados das aves já gravadas (só campo nulo).
 
 ---
 

@@ -1,0 +1,178 @@
+catalogo;nome;tipo;pai;dieta;pais_codigo;pais_nome;inicio_ma;fim_ma;status;idade;localidade;fonte;estados
+ABELHAS_BRASIL;Tetragonisca;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Tetragonisca angustula;SPECIES;Tetragonisca;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|ES|GO|MG|MT|PA|PE|PR|RJ|SC|SP
+ABELHAS_BRASIL;Tetragonisca buchwaldi;SPECIES;Tetragonisca;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Tetragonisca weyrauchi;SPECIES;Tetragonisca;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|RO
+ABELHAS_BRASIL;Tetragonisca fiebrigi;SPECIES;Tetragonisca;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;MS|MT|PR|RS|SC|SP
+ABELHAS_BRASIL;Melipona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Melipona quadrifasciata;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|ES|GO|MG|MT|PE|PR|RJ|RS|SC|SP
+ABELHAS_BRASIL;Melipona scutellaris;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AL|BA|GO|PB|PE|SE
+ABELHAS_BRASIL;Melipona fulva;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|PA|RR
+ABELHAS_BRASIL;Melipona quinquefasciata;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;CE|DF|GO|MG|MS|MT|PI|SP
+ABELHAS_BRASIL;Melipona bicolor;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;ES|MG|MT|PR|RJ|RS|SC|SP
+ABELHAS_BRASIL;Melipona subnitida;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AL|CE|MA|PE|PI|RN
+ABELHAS_BRASIL;Melipona marginata;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|BA|ES|MG|PR|RJ|RS|SC|SP
+ABELHAS_BRASIL;Melipona asilvai;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|CE|MG|PB|PE|PI|RN
+ABELHAS_BRASIL;Melipona capixaba;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;ES|MT
+ABELHAS_BRASIL;Melipona cramptoni;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;RR
+ABELHAS_BRASIL;Melipona eburnea;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM
+ABELHAS_BRASIL;Melipona flavolineata;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|MA|MT|PA|SP
+ABELHAS_BRASIL;Melipona fuliginosa;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|MA|MT|PA|RO
+ABELHAS_BRASIL;Melipona interrupta;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|MA|PA
+ABELHAS_BRASIL;Melipona lateralis;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|RR
+ABELHAS_BRASIL;Melipona melanoventer;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;MT|PA|PB|RO
+ABELHAS_BRASIL;Melipona mondury;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|ES|MG|PR|RJ|RS|SC|SP
+ABELHAS_BRASIL;Melipona obscurior;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;PR|RS|SC
+ABELHAS_BRASIL;Melipona puncticollis;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|PA|RR
+ABELHAS_BRASIL;Melipona rufiventris;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;CE|DF|ES|GO|MA|MG|MS|MT|PI|RJ|SP
+ABELHAS_BRASIL;Melipona seminigra;SPECIES;Melipona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|MA|MG|MT|PA|RO
+ABELHAS_BRASIL;Scaptotrigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Scaptotrigona postica;SPECIES;Scaptotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|ES|GO|MG|MS|PR|RJ|RS|SC|SE|SP|TO
+ABELHAS_BRASIL;Scaptotrigona depilis;SPECIES;Scaptotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;DF|GO|MG|MS|PB|PR|RN|RS|SC|SP
+ABELHAS_BRASIL;Scaptotrigona bipunctata;SPECIES;Scaptotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|CE|ES|MG|MS|PR|RJ|RS|SC|SP
+ABELHAS_BRASIL;Scaptotrigona marialiceae;SPECIES;Scaptotrigona;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Scaptotrigona xanthotricha;SPECIES;Scaptotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|ES|MG|MT|SP
+ABELHAS_BRASIL;Scaptotrigona polysticta;SPECIES;Scaptotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|DF|GO|MG|MT|RO|RR|SP
+ABELHAS_BRASIL;Scaptotrigona tubiba;SPECIES;Scaptotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|MG|RS|SP
+ABELHAS_BRASIL;Scaptotrigona jujuyensis;SPECIES;Scaptotrigona;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia minima;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|DF|MA|PA
+ABELHAS_BRASIL;Plebeia emerina;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;PR|RS|SC|SP
+ABELHAS_BRASIL;Plebeia droryana;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|ES|MG|PE|PR|RJ|RN|RS|SC|SP
+ABELHAS_BRASIL;Plebeia poecilochroa;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|ES|RJ
+ABELHAS_BRASIL;Plebeia flavocincta;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|CE|MG|PB|PE|PI|PR|RN
+ABELHAS_BRASIL;Plebeia alvarengai;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;TO
+ABELHAS_BRASIL;Plebeia franki;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia goeldiana;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM
+ABELHAS_BRASIL;Plebeia mansita;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia pulchra;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia saiqui;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;RS|SC|SP
+ABELHAS_BRASIL;Plebeia lucii;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;ES|MG
+ABELHAS_BRASIL;Plebeia julianii;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;PR|SC
+ABELHAS_BRASIL;Plebeia nigriceps;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;PR|RS
+ABELHAS_BRASIL;Plebeia remota;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;MT|PR|RS|SC|SP
+ABELHAS_BRASIL;Plebeia mosquito;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;PE|RN
+ABELHAS_BRASIL;Plebeia catamarcensis;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;RS
+ABELHAS_BRASIL;Plebeia fulvopilosa;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia kerri;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;RO
+ABELHAS_BRASIL;Plebeia melanica;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia molesta;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia peruvicola;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia phrynostoma;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;ES|MG
+ABELHAS_BRASIL;Plebeia vidali;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia beckeri;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Plebeia cora;SPECIES;Plebeia;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Trigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Trigona spinipes;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|CE|DF|ES|MA|MG|PB|PE|PI|PR|RJ|RN|RS|SC|SP|TO
+ABELHAS_BRASIL;Trigona amazonensis;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|MS|MT|RO|TO
+ABELHAS_BRASIL;Trigona hyalinata;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|ES|GO|MA|MG|MS|PI|RO|SP|TO
+ABELHAS_BRASIL;Trigona braueri;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AL|BA|CE|ES|MG|PB|PE|RJ|SC|SE|SP|TO
+ABELHAS_BRASIL;Trigona guianae;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|MT|PA|RO|TO
+ABELHAS_BRASIL;Trigona truculenta;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|DF|GO|MA|MG|MT|PA|RO|SP|TO
+ABELHAS_BRASIL;Trigona pallens;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|CE|DF|GO|MA|MT|PA|PI|RO|TO
+ABELHAS_BRASIL;Trigona recursa;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|BA|DF|GO|MA|MG|PA|PI|RO|SP|TO
+ABELHAS_BRASIL;Trigona albipennis;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|BA|CE|GO|MA|MG|PA|PI|SP|TO
+ABELHAS_BRASIL;Trigona branneri;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|MA|MG|MT|PA|RO|TO
+ABELHAS_BRASIL;Trigona chanchamayoensis;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|MS|MT|PA|RO
+ABELHAS_BRASIL;Trigona corvina;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AP|PA|RJ|RN|SC|SP
+ABELHAS_BRASIL;Trigona crassipes;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|PA|RO
+ABELHAS_BRASIL;Trigona dallatorreana;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|AP|MA|MT|PA|RO|TO
+ABELHAS_BRASIL;Trigona dimidiata;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|PA|RO
+ABELHAS_BRASIL;Trigona fuscipennis;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|DF|ES|GO|MG|MS|PA|PB|PE|PR|TO
+ABELHAS_BRASIL;Trigona permodica;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|RO
+ABELHAS_BRASIL;Trigona polysticta;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Trigona williana;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|MA|MT|PA|RO|RR
+ABELHAS_BRASIL;Trigona nigra;SPECIES;Trigona;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Oxytrigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Oxytrigona tataira;SPECIES;Oxytrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|CE|GO|MA|MG|MS|PA|PI|PR|RJ|SC|SP
+ABELHAS_BRASIL;Oxytrigona obscura;SPECIES;Oxytrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|MT|PA|RO|RR|TO
+ABELHAS_BRASIL;Oxytrigona banana;SPECIES;Oxytrigona;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Oxytrigona daemoniaca;SPECIES;Oxytrigona;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Oxytrigona cagafogo;SPECIES;Oxytrigona;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Oxytrigona mulfordi;SPECIES;Oxytrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|RO
+ABELHAS_BRASIL;Oxytrigona flaveola;SPECIES;Oxytrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|MT|PA|RO|TO
+ABELHAS_BRASIL;Oxytrigona ignis;SPECIES;Oxytrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;MA|PA|PI
+ABELHAS_BRASIL;Partamona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Partamona cupira;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;DF|GO|MG|PE|RN|SP|TO
+ABELHAS_BRASIL;Partamona pearsoni;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|MA|PA
+ABELHAS_BRASIL;Partamona helleri;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|ES|MG|MT|PE|PR|RJ|SC|SP
+ABELHAS_BRASIL;Partamona mulata;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;MS|MT
+ABELHAS_BRASIL;Partamona ailyae;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|GO|MA|MT|PA|PI|RO|TO
+ABELHAS_BRASIL;Partamona batesi;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM
+ABELHAS_BRASIL;Partamona combinata;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|DF|GO|MA|MG|MT|PA|RO|TO
+ABELHAS_BRASIL;Partamona ferreirai;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|PA
+ABELHAS_BRASIL;Partamona rustica;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|MG|MT
+ABELHAS_BRASIL;Partamona seridoensis;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;CE|MA|MT|PB|PE|RN
+ABELHAS_BRASIL;Partamona sooretamae;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|ES
+ABELHAS_BRASIL;Partamona vicina;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|AP|GO|MT|PA|RO|RR
+ABELHAS_BRASIL;Partamona criptica;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;ES|MG|RJ|SC
+ABELHAS_BRASIL;Partamona mourei;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|PA|RR
+ABELHAS_BRASIL;Partamona gregaria;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|PA|PB
+ABELHAS_BRASIL;Partamona nigrior;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|GO|PA|RR
+ABELHAS_BRASIL;Partamona nhambiquara;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;GO|MT|RO
+ABELHAS_BRASIL;Partamona testacea;SPECIES;Partamona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|AP|MA|MT|PA|RO
+ABELHAS_BRASIL;Frieseomelitta;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Frieseomelitta varia;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|CE|DF|GO|MA|MG|MT|PA|PE|PI|RN|SP|TO
+ABELHAS_BRASIL;Frieseomelitta doederleini;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AL|BA|CE|MA|MT|PB|PE|PI|RN|TO
+ABELHAS_BRASIL;Frieseomelitta flavicornis;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|MG|MT|PA|RN
+ABELHAS_BRASIL;Frieseomelitta meadewaldoi;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|PB|RN
+ABELHAS_BRASIL;Frieseomelitta paupera;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AP
+ABELHAS_BRASIL;Frieseomelitta longipes;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|RR
+ABELHAS_BRASIL;Frieseomelitta silvestrii;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|BA|GO|PA|RO|SP
+ABELHAS_BRASIL;Frieseomelitta trichocerata;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|MS|MT|PA|PB|RO
+ABELHAS_BRASIL;Frieseomelitta paranigra;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;PA
+ABELHAS_BRASIL;Frieseomelitta dispar;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|ES|MG
+ABELHAS_BRASIL;Frieseomelitta languida;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|GO|MG|TO
+ABELHAS_BRASIL;Frieseomelitta portoi;SPECIES;Frieseomelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|MA|PA
+ABELHAS_BRASIL;Nannotrigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Nannotrigona testaceicornis;SPECIES;Nannotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|ES|GO|MG|MT|PR|RJ|SC|SP
+ABELHAS_BRASIL;Nannotrigona melanocera;SPECIES;Nannotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|RO
+ABELHAS_BRASIL;Nannotrigona punctata;SPECIES;Nannotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AP|BA|CE|PA|PB|PE|RN|SE
+ABELHAS_BRASIL;Nannotrigona schultzei;SPECIES;Nannotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|PA|RO
+ABELHAS_BRASIL;Nannotrigona chapadana;SPECIES;Nannotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;MT|RO
+ABELHAS_BRASIL;Nannotrigona dutrae;SPECIES;Nannotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;MA|PA
+ABELHAS_BRASIL;Leurotrigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Leurotrigona muelleri;SPECIES;Leurotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;DF|GO|MG|MS|MT|RJ|RO|SC|SP|TO
+ABELHAS_BRASIL;Leurotrigona gracilis;SPECIES;Leurotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|MT
+ABELHAS_BRASIL;Leurotrigona pusilla;SPECIES;Leurotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM
+ABELHAS_BRASIL;Leurotrigona crispula;SPECIES;Leurotrigona;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Cephalotrigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Cephalotrigona capitata;SPECIES;Cephalotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AL|AP|MG|MT|PA|RJ|SC|SP
+ABELHAS_BRASIL;Cephalotrigona femorata;SPECIES;Cephalotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|MT|PA|RO|TO
+ABELHAS_BRASIL;Lestrimelitta;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Lestrimelitta limao;SPECIES;Lestrimelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;CE|DF|MA|MG|MS|PR|RS|SC|SP|TO
+ABELHAS_BRASIL;Lestrimelitta rufipes;SPECIES;Lestrimelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|BA|GO|MA|MG|MT|PA|PI|RJ|SC|TO
+ABELHAS_BRASIL;Lestrimelitta glabrata;SPECIES;Lestrimelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|RR
+ABELHAS_BRASIL;Lestrimelitta glaberrima;SPECIES;Lestrimelitta;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Lestrimelitta monodonta;SPECIES;Lestrimelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|RR
+ABELHAS_BRASIL;Lestrimelitta nana;SPECIES;Lestrimelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AP
+ABELHAS_BRASIL;Lestrimelitta rufa;SPECIES;Lestrimelitta;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;RO
+ABELHAS_BRASIL;Lestrimelitta similis;SPECIES;Lestrimelitta;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Schwarziana;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Schwarziana quadripunctata;SPECIES;Schwarziana;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|ES|MG|PR|RS|SC|SP
+ABELHAS_BRASIL;Schwarziana mourei;SPECIES;Schwarziana;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;MG|SP
+ABELHAS_BRASIL;Schwarziana bocainensis;SPECIES;Schwarziana;;BR;Brasil;;;;;;abelhassf;
+ABELHAS_BRASIL;Paratrigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Paratrigona lineata;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|GO|MA|MG|MS|MT|SP|TO
+ABELHAS_BRASIL;Paratrigona subnuda;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|ES|MG|PR|RJ|RS|SC|SP
+ABELHAS_BRASIL;Paratrigona compsa;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM
+ABELHAS_BRASIL;Paratrigona impunctata;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|MT|PA|PB|RO|RR
+ABELHAS_BRASIL;Paratrigona euxanthospila;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM
+ABELHAS_BRASIL;Paratrigona lineatifrons;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM
+ABELHAS_BRASIL;Paratrigona opaca;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;PA
+ABELHAS_BRASIL;Paratrigona pannosa;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|AP|PA|TO
+ABELHAS_BRASIL;Paratrigona prosopiformis;SPECIES;Paratrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|RO
+ABELHAS_BRASIL;Duckeola;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Duckeola ghilianii;SPECIES;Duckeola;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM|PA
+ABELHAS_BRASIL;Duckeola pavani;SPECIES;Duckeola;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM
+ABELHAS_BRASIL;Camargoia;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Camargoia camargoi;SPECIES;Camargoia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AM
+ABELHAS_BRASIL;Camargoia nordestina;SPECIES;Camargoia;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;CE|PI
+ABELHAS_BRASIL;Dolichotrigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Dolichotrigona mendersoni;SPECIES;Dolichotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;AC|AM|RO
+ABELHAS_BRASIL;Dolichotrigona rondoni;SPECIES;Dolichotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;RO
+ABELHAS_BRASIL;Geotrigona;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Geotrigona mombuca;SPECIES;Geotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|GO|MG|MT|PA|PI|SP|TO
+ABELHAS_BRASIL;Geotrigona subterranea;SPECIES;Geotrigona;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;BA|DF|MG|SP
+ABELHAS_BRASIL;Mourella;GENUS;Meliponini;;;;;;;;;abelhassf;
+ABELHAS_BRASIL;Mourella caerulea;SPECIES;Mourella;;BR;Brasil;;;;;;abelhassf+gbif-2026-11-25;RS|SC
