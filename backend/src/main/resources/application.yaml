@@ -5,9 +5,9 @@ spring:
   datasource:
     # Porta 5545: o container mapeia 5545->5432 para não colidir com
     # um PostgreSQL nativo (5432) nem com o viagem-legal (5544).
-    url: ${DB_URL:jdbc:postgresql://localhost:5545/dinosaurworld}
-    username: ${DB_USER:dinosaurworld}
-    password: ${DB_PASSWORD:dinosaurworld}
+    url: ${DB_URL:jdbc:postgresql://localhost:5545/dendrogramworld}
+    username: ${DB_USER:dendrogramworld}
+    password: ${DB_PASSWORD:dendrogramworld}
     driver-class-name: org.postgresql.Driver
 
   jpa:

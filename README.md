@@ -35,9 +35,9 @@ Porta do host: **5545** (não usa 5432 nem a 5544 do `viagem-legal`).
 3. Aba **Environment variables**:
 
 ```
-DB_URL=jdbc:postgresql://localhost:5545/dinosaurworld
-DB_USER=dinosaurworld
-DB_PASSWORD=dinosaurworld
+DB_URL=jdbc:postgresql://localhost:5545/dendrogramworld
+DB_USER=dendrogramworld
+DB_PASSWORD=dendrogramworld
 ```
 
 A aplicação sobe em `http://localhost:8082`.
