@@ -37,7 +37,11 @@ export type Textos = {
   catalogoMosa: string;
   catalogoIctio: string;
   catalogoSauropsida: string;
+  catalogoAves: string;
+  catalogoAbelhas: string;
   idioma: string;
+  menuAbrir: string;
+  menuFechar: string;
   falhaRoster: string;
   confiraBackend: string;
   montandoClado: string;
@@ -57,6 +61,8 @@ export type Textos = {
   buscandoIlustracao: string;
   semFicha: string;
   abrirWiki: string;
+  abrirCommons: string;
+  creditoImagem: string;
   anterior: string;
   proximo: string;
   clado: string;
@@ -71,6 +77,14 @@ export type Textos = {
   statusNenhum: string;
   semDieta: string;
   semPais: string;
+  estados: string;
+  estadosDica: string;
+  estadoComRegistro: string;
+  carregandoMapaBrasil: string;
+  falhaMapaBrasil: string;
+  mapaBrasilAria: string;
+  fontesAves: string;
+  fontesAbelhas: string;
   onde: string;
   buscandoSitio: string;
   falhaSitio: string;
@@ -87,4 +101,11 @@ export type Textos = {
   herancaSitio: string;
   coordenadaNota: string;
   emLugar: string;
+  voltarInicio: string;
+  hubTitulo: string;
+  hubSubtitulo: string;
+  hubDinos: string;
+  hubDinosTexto: string;
+  hubAvesTexto: string;
+  hubAbelhasTexto: string;
 };

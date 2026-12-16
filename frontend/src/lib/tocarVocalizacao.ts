@@ -1,3 +1,5 @@
+import { publicoUrl } from "@/lib/api";
+
 const VOLUME = 0.55;
 const ARQUIVO_OK = /^[a-zA-Z0-9_-]+\.mp3$/;
 
@@ -8,7 +10,7 @@ export function arquivoSomOk(nome: string | null | undefined): boolean {
 }
 
 export function urlSomDino(arquivo: string): string {
-  return `/audio/dinos/${arquivo}`;
+  return publicoUrl(`/audio/dinos/${arquivo}`);
 }
 
 export function pararVocalizacao() {

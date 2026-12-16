@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from "react";
+import { publicoUrl } from "@/lib/api";
 
 const CHAVE = "dw.som";
 const VOLUME = 0.22;
-const SRC = "/audio/ambiente.mp3";
+const SRC = publicoUrl("/audio/ambiente.mp3");
 
 /**
  * Loop ambiente. Começa pausado — o navegador bloqueia autoplay

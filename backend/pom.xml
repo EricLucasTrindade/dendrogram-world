@@ -11,8 +11,8 @@
     <groupId>com.dinosaurworld</groupId>
     <artifactId>dinosaur-world</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>dinosaur-world</name>
-    <description>Roster taxonômico do Dinosaur World — update setembro 2026</description>
+    <name>dendrogram-world</name>
+    <description>Roster taxonômico do Dendrogram World — update setembro 2026</description>
 
     <properties>
         <java.version>25</java.version>

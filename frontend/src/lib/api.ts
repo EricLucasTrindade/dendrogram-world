@@ -6,6 +6,13 @@ export function apiUrl(caminho: string) {
   return `${API_BASE}${caminho}`;
 }
 
+/** Arquivo estático (mapas, áudio, fundos). Respeita o base do Pages. */
+export function publicoUrl(caminho: string) {
+  const base = String(import.meta.env.BASE_URL ?? "/").replace(/\/$/, "");
+  const path = caminho.startsWith("/") ? caminho : `/${caminho}`;
+  return `${base}${path}`;
+}
+
 export class ApiError extends Error {
   status: number;
   constructor(message: string, status: number) {

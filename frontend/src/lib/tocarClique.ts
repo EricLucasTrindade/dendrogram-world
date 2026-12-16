@@ -1,13 +1,15 @@
+import { publicoUrl } from "@/lib/api";
+
 const VOLUME = 0.48;
 
 type SomUi = "clique" | "abrir" | "fechar" | "abrirFicha" | "fecharFicha";
 
 const SRC: Record<SomUi, string> = {
-  clique: "/audio/clique.mp3",
-  abrir: "/audio/abrir.mp3",
-  fechar: "/audio/fechar.mp3",
-  abrirFicha: "/audio/abrir-ficha.mp3",
-  fecharFicha: "/audio/fechar-ficha.mp3",
+  clique: publicoUrl("/audio/clique.mp3"),
+  abrir: publicoUrl("/audio/abrir.mp3"),
+  fechar: publicoUrl("/audio/fechar.mp3"),
+  abrirFicha: publicoUrl("/audio/abrir-ficha.mp3"),
+  fecharFicha: publicoUrl("/audio/fechar-ficha.mp3"),
 };
 
 const cache: Partial<Record<SomUi, HTMLAudioElement>> = {};

@@ -27,7 +27,8 @@ public final class ReptileCsv {
             String pai,
             Dieta dieta,
             String paisCodigo,
-            String paisNome
+            String paisNome,
+            String estados
     ) {
     }
 
@@ -99,7 +100,19 @@ public final class ReptileCsv {
             codigo = null;
             pais = null;
         }
-        return new Linha(catalogo, nome, tipo, pai, dieta(partes[4].trim()), codigo, pais);
+        String estados = partes.length > 13 ? estados(partes[13].trim()) : null;
+        return new Linha(catalogo, nome, tipo, pai, dieta(partes[4].trim()), codigo, pais, estados);
+    }
+
+    /**
+     * Coluna 14, só no CSV das aves: siglas de UF separadas por "|".
+     * Qualquer outro formato vira nulo, para não gravar lixo na ficha.
+     */
+    private static String estados(String texto) {
+        if (texto.isEmpty() || !texto.matches("[A-Z]{2}(\\|[A-Z]{2})*")) {
+            return null;
+        }
+        return texto;
     }
 
     private static Catalogo catalogo(String texto) {

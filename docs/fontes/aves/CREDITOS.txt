@@ -1,0 +1,77 @@
+Créditos e méritos — catálogo de aves do Brasil
+
+O seed da árvore fica em backend/src/main/resources/seed/aves-brasil.csv.
+A coluna "fonte" de cada linha diz de onde veio cada dado
+(ex.: cbro-2021+avonet-2022+gbif-2026-11-25).
+
+------------------------------------------------------------------------
+1. Lista de espécies (checklist)
+
+Pacheco, J.F.; Silveira, L.F.; Aleixo, A.; Agne, C.E.; Bencke, G.A.; Bravo,
+G.A.; Brito, G.R.R.; Cohn-Haft, M.; Maurício, G.N.; Naka, L.N.; Olmos, F.;
+Posso, S.; Lees, A.C.; Figueiredo, L.F.A.; Carrano, E.; Guedes, R.C.;
+Cesari, E.; Franz, I.; Schunck, F. & Piacentini, V.Q. 2021. Annotated
+checklist of the birds of Brazil by the Brazilian Ornithological Records
+Committee – second edition. Ornithology Research, 29(2).
+  https://doi.org/10.1007/s43388-021-00058-x
+  Uso: ordem, família, gênero e espécie (lista primária, sem subespécie).
+
+------------------------------------------------------------------------
+2. Dieta (coluna "dieta")
+
+Tobias, J.A. et al. 2022. AVONET: morphological, ecological and
+geographical data for all birds. Ecology Letters, 25, 581–597.
+  https://doi.org/10.1111/ele.13898
+  Dados: https://figshare.com/articles/dataset/16586228 (ELEData.zip,
+  TraitData/AVONET2_eBird e AVONET1_BirdLife). Licença CC BY 4.0.
+  O AVONET reorganiza as dietas de Wilman et al. 2014 (EltonTraits 1.0,
+  Ecology 95:2027).
+
+Uso: coluna Trophic.Niche, convertida para o enum do projeto:
+  Frugivore, Granivore, Nectarivore, Herbivore terrestrial/aquatic -> HERBIVORO
+  Invertivore -> INSETIVORO  (inclui outros invertebrados)
+  Vertivore, Scavenger -> CARNIVORO
+  Aquatic predator -> PISCIVORO  (peixes e presas aquáticas)
+  Omnivore -> ONIVORO
+Nome do CBRO diferente do AVONET: o nome aceito/sinônimos do GBIF
+Backbone fazem a ponte (coluna nome_avonet em dieta-avonet.csv).
+Gênero recebe dieta só quando todas as espécies concordam.
+33 espécies (nomes recentes do CBRO sem correspondência) ficam sem dieta.
+
+------------------------------------------------------------------------
+3. Estados (coluna "estados")
+
+GBIF.org (25 de novembro de 2026) GBIF Occurrence Search.
+  https://www.gbif.org/occurrence/search?taxon_key=212&country=BR
+  API pública v1. Cada conjunto de dados mantém a licença e a autoria
+  do publicador (eBird/Cornell Lab, WikiAves, coleções de museus etc.).
+  Para publicação formal, gerar um "derived dataset" com DOI no GBIF a
+  partir de estados-gbif.csv: https://www.gbif.org/derived-dataset
+
+Critério (aplicar_no_seed.mjs):
+  - UF calculada pelo GBIF a partir da coordenada (GADM), sem problema
+    geoespacial, ocorrência presente; sem cativeiro nem fóssil.
+  - A UF entra com ao menos 2 registros e frequência relativa (registros
+    da espécie / registros de aves na UF) de pelo menos 1% da UF onde a
+    espécie é mais frequente. A UF de pico entra sempre.
+  - Nome sem casamento exato no GBIF, ou dois nomes CBRO na mesma
+    espécie GBIF, ficam sem estados (227 de 1971).
+
+Limites: "estado com registro" não é mapa de distribuição oficial.
+Registro de vagante entra; espécie pouco amostrada pode faltar numa UF.
+Quando o GBIF junta duas espécies que o CBRO separa e só uma casa pelo
+nome, a lista daquela espécie pode incluir a área da outra.
+
+------------------------------------------------------------------------
+4. Mapa do Brasil na ficha (destaque das UFs)
+
+Malha territorial simplificada do IBGE (API de malhas, qualidade mínima,
+intrarregião UF), gravada em frontend/public/mapas/brasil-estados.geojson.
+  https://servicodados.ibge.gov.br/api/docs/malhas
+Os estados destacados vêm da coluna "estados" (GBIF), não da malha em si.
+
+------------------------------------------------------------------------
+5. Imagens e texto da ficha (ao vivo, não gravados no banco)
+
+Wikipedia e Wikimedia Commons, como nos outros catálogos. O crédito de
+cada foto aparece na ficha no momento da busca.

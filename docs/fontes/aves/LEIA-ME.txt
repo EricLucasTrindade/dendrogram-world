@@ -1,0 +1,36 @@
+Fontes para o catálogo de aves (não vão para o seed do Spring).
+
+Coloque aqui o Excel/CSV baixado, por exemplo:
+  cbro-2021.xlsx
+  cbro-2021.csv
+
+Indique a edição e a data do download. A lista que o sistema carrega
+fica em backend/src/main/resources/seed/aves-brasil.csv (sem subespécie).
+Para gerar de novo a partir de "lista primária.csv": python gerar_seed_aves.py
+
+Dieta e estados (créditos completos em CREDITOS.txt):
+  dieta-avonet.csv   dieta por espécie, do AVONET (Tobias et al. 2022)
+  estados-gbif.csv   registros por UF, do GBIF (contagens brutas)
+
+  1. node extrair_dieta_avonet.mjs <AVONET2_eBird.csv> <AVONET1_BirdLife.csv>
+     (ELEData.zip do AVONET no Figshare; a aba eBird vem em .xlsx e
+     precisa ser exportada como CSV antes)
+  2. node coletar_estados_gbif.mjs   (consulta a API do GBIF, ~2 min)
+  3. node aplicar_no_seed.mjs        (grava dieta, estados e fonte no seed)
+
+gerar_seed_aves.py recria o seed sem dieta e estados: rode o passo 3
+de novo depois dele. Os passos 1 e 2 só são necessários para atualizar
+os dados de origem.
+
+O arquivo fauna_brasil_por_regiao.csv deste diretório não contém Aves;
+não entra no seed.
+
+Mapa na ficha (destaque de UF):
+  frontend/public/mapas/brasil-estados.geojson  (malha IBGE mínima)
+
+Referências:
+  https://www.cbro.org.br/listas/
+  https://fauna.jbrj.gov.br/fauna/
+  https://doi.org/10.1111/ele.13898 (AVONET)
+  https://www.gbif.org/
+  https://servicodados.ibge.gov.br/api/docs/malhas

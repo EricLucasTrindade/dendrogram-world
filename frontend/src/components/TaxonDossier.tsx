@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, ExternalLink, Volume2, VolumeX, X } from "lucide-react";
 import { CarregandoRoster } from "@/components/CarregandoRoster";
 import { BandeiraPais, IconeDieta } from "@/components/FichaIcones";
+import { MapaEstadosBrasil } from "@/components/MapaEstadosBrasil";
 import { MapaLocalidade } from "@/components/MapaLocalidade";
 import type { TaxonNode, WikiResumo } from "@/lib/types";
 import { rotuloDietaI18n, rotuloStatusI18n, useIdioma } from "@/lib/i18n";
@@ -19,6 +20,10 @@ type Props = {
   onClose: () => void;
   onExited: () => void;
   onSelect: (id: number) => void;
+  /** Catálogo de aves: fonte da dieta e dos estados. */
+  fontesAves?: boolean;
+  /** Catálogo de abelhas: mapa de UFs e crédito GBIF. */
+  fontesAbelhas?: boolean;
 };
 
 export function TaxonDossier({
@@ -29,7 +34,10 @@ export function TaxonDossier({
   onClose,
   onExited,
   onSelect,
+  fontesAves = false,
+  fontesAbelhas = false,
 }: Props) {
+  const mapaBrasil = fontesAves || fontesAbelhas;
   const [wiki, setWiki] = useState<WikiResumo | null>(null);
   const [carregando, setCarregando] = useState(true);
   const [ouvindo, setOuvindo] = useState(false);
@@ -214,7 +222,11 @@ export function TaxonDossier({
           </ol>
         </section>
 
-        <MapaLocalidade id={no.id} nome={no.nome} tipo={no.tipo} />
+        {mapaBrasil
+          ? no.estados && <MapaEstadosBrasil estados={no.estados} />
+          : (
+            <MapaLocalidade id={no.id} nome={no.nome} tipo={no.tipo} />
+          )}
 
         <section>
           <h3 className="mb-2 text-[11px] tracking-[0.18em] text-stone-500 uppercase">
@@ -231,6 +243,14 @@ export function TaxonDossier({
               {t("semFicha")}
             </p>
           )}
+          {(wiki?.credito || wiki?.licenca) && (
+            <p className="mt-3 text-xs leading-relaxed text-stone-500">
+              {t("creditoImagem", {
+                credito: wiki.credito ?? "",
+                licenca: wiki.licenca ? ` · ${wiki.licenca}` : "",
+              })}
+            </p>
+          )}
           {wiki?.url && (
             <a
               href={wiki.url}
@@ -238,11 +258,20 @@ export function TaxonDossier({
               rel="noreferrer"
               className="mt-3 inline-flex items-center gap-1 text-sm text-amber-200 hover:underline"
             >
-              {t("abrirWiki")} <ExternalLink size={14} />
+              {wiki.url.includes("commons.wikimedia")
+                ? t("abrirCommons")
+                : t("abrirWiki")}{" "}
+              <ExternalLink size={14} />
             </a>
           )}
           {temSom && no.somNota && (
             <p className="mt-3 text-xs leading-relaxed text-stone-500">{no.somNota}</p>
+          )}
+          {fontesAves && (no.dieta || no.estados) && (
+            <p className="mt-3 text-xs leading-relaxed text-stone-500">{t("fontesAves")}</p>
+          )}
+          {fontesAbelhas && no.estados && (
+            <p className="mt-3 text-xs leading-relaxed text-stone-500">{t("fontesAbelhas")}</p>
           )}
         </section>
       </div>

@@ -37,15 +37,15 @@ export const WIKI_HOST: Record<Idioma, string> = {
 };
 
 export const WIKI_SUFIXOS: Record<Idioma, string[]> = {
-  "pt-BR": [" (dinossauro)", " (gênero)"],
-  en: [" (dinosaur)", " (genus)"],
-  de: [" (Dinosaurier)", " (Gattung)"],
-  it: [" (dinosauro)", " (genere)"],
-  es: [" (dinosaurio)", " (género)"],
-  fr: [" (dinosaure)", " (genre)"],
-  ru: [" (динозавр)", " (род)"],
-  zh: [" (恐龙)", " (属)"],
-  hi: [" (डायनासोर)", " (वंश)"],
+  "pt-BR": [" (dinossauro)", " (gênero)", " (abelha)"],
+  en: [" (dinosaur)", " (genus)", " (bee)"],
+  de: [" (Dinosaurier)", " (Gattung)", " (Biene)"],
+  it: [" (dinosauro)", " (genere)", " (ape)"],
+  es: [" (dinosaurio)", " (género)", " (abeja)"],
+  fr: [" (dinosaure)", " (genre)", " (abeille)"],
+  ru: [" (динозавр)", " (род)", " (пчела)"],
+  zh: [" (恐龙)", " (属)", " (蜜蜂)"],
+  hi: [" (डायनासोर)", " (वंश)", " (मधुमक्खी)"],
 };
 
 export const OPCOES_IDIOMA: { id: Idioma; rotulo: string; bandeira: string }[] = [

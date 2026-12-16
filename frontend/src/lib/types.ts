@@ -14,6 +14,8 @@ export type TaxonNode = {
   dieta: Dieta | null;
   paisCodigo: string | null;
   paisNome: string | null;
+  /** Só nas aves: siglas de UF separadas por "|". */
+  estados: string | null;
   somArquivo: string | null;
   somNota: string | null;
   filhos: TaxonNode[];
@@ -36,6 +38,7 @@ export type TaxonPlano = {
   dieta: Dieta | null;
   paisCodigo: string | null;
   paisNome: string | null;
+  estados: string | null;
   somArquivo: string | null;
   somNota: string | null;
 };
@@ -45,4 +48,6 @@ export type WikiResumo = {
   extrato: string;
   imagem: string | null;
   url: string | null;
+  credito: string | null;
+  licenca: string | null;
 };

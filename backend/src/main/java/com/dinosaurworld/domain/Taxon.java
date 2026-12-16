@@ -82,7 +82,7 @@ public class Taxon {
 
     /**
      * Só em GENUS/SPECIES. Preenchido pelo enriquecimento (clado + overrides),
-     * não pelo seed da árvore.
+     * não pelo seed da árvore — exceto nas aves, que trazem a dieta no CSV.
      */
     @Enumerated(EnumType.STRING)
     @Column(length = 20)
@@ -94,6 +94,13 @@ public class Taxon {
 
     @Column(name = "pais_nome", length = 80)
     private String paisNome;
+
+    /**
+     * Só nas aves: UFs com registro no GBIF, separadas por "|" (ex.: "AM|PA").
+     * Vem do seed; nulo quando não há registro atribuível à espécie.
+     */
+    @Column(length = 100)
+    private String estados;
 
     /**
      * Nome do MP3 em /audio/dinos/. Preenchido pelo enriquecimento

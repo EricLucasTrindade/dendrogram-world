@@ -1,0 +1,72 @@
+Créditos e méritos — catálogo de abelhas sem ferrão
+
+Este diretório guarda a lista bruta. O seed da árvore fica em
+backend/src/main/resources/seed/abelhas-brasil.csv.
+
+------------------------------------------------------------------------
+1. Lista de espécies (checklist)
+
+Abelhas SF — Catálogo de Espécies de Abelhas Sem Ferrão
+  https://abelhassf.com.br/especies.html
+  Uso neste projeto: nomes populares, nome científico, gênero e região
+  da lista-primaria.csv. Não copiamos fotos nem textos do site
+  (conteúdo do site permanece de seus autores).
+
+Complemento científico (ocorrência oficial de Meliponini manejadas):
+  Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio)
+  Portaria nº 665, de 3 de novembro de 2021
+  Catálogo Nacional de Abelhas-Nativas-Sem-Ferrão
+  https://www.gov.br/icmbio
+
+------------------------------------------------------------------------
+2. Imagens e texto da ficha (ao vivo, não gravados no banco)
+
+Mesmo padrão dos dinossauros e das aves: o dossiê busca a ilustração
+pelo nome científico.
+
+  Wikipedia (resumo e, quando houver, foto da página)
+    API: /api/rest_v1/page/summary/
+    Texto: CC BY-SA
+    https://www.wikipedia.org/
+
+  Wikimedia Commons (foto se a Wikipedia não tiver imagem)
+    API: /w/api.php (busca no espaço File)
+    Cada arquivo traz autor e licença (CC BY / CC BY-SA, etc.)
+    A ficha mostra: autor · licença · link do arquivo
+    https://commons.wikimedia.org/
+
+Exemplo conferido na montagem deste catálogo
+  Tetragonisca angustula (jataí)
+  Foto: Bibafu — File:Tetragonisca angustula.JPG
+  Licença: CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Tetragonisca_angustula.JPG
+
+O crédito completo de cada foto aparece na ficha no momento da busca.
+Não redistribuímos o arquivo de imagem no repositório.
+
+------------------------------------------------------------------------
+3. Estados (coluna "estados" no seed)
+
+Fonte dos registros: GBIF.org Occurrence Search (API), família Apidae,
+Brasil, sem LIVING_SPECIMEN nem FOSSIL_SPECIMEN.
+  scripts: coletar_estados_gbif.mjs → estados-gbif.csv
+           aplicar_no_seed.mjs → seed/abelhas-brasil.csv
+  Contagens por UF (GADM 3.6). Corte: mínimo 2 registros e fração do
+  pico de frequência relativa (mesmo critério das aves).
+  Consulta de 2026-11-25. Cite o GBIF ao republicar o derived dataset:
+  https://www.gbif.org/derived-dataset
+
+Contorno do mapa na ficha: malha IBGE mínima
+  frontend/public/mapas/brasil-estados.geojson
+  (mesmo arquivo das aves)
+
+Complemento oficial de ocorrência de Meliponini manejadas (não usado
+ainda no seed de estados):
+  ICMBio — Portaria nº 665/2021
+
+------------------------------------------------------------------------
+4. O que não entra
+
+Fotos do site Abelhas SF — não foram baixadas nem espelhadas.
+A região textual da lista Abelhas SF fica em nomes-populares.csv;
+não pinta o mapa (o mapa usa UFs do GBIF).

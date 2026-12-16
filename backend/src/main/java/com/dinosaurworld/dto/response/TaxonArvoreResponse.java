@@ -18,6 +18,7 @@ public record TaxonArvoreResponse(
         Dieta dieta,
         String paisCodigo,
         String paisNome,
+        String estados,
         String somArquivo,
         String somNota,
         List<TaxonArvoreResponse> filhos
@@ -39,6 +40,7 @@ public record TaxonArvoreResponse(
                 null,
                 null,
                 null,
+                null,
                 filhos
         );
     }
@@ -54,6 +56,7 @@ public record TaxonArvoreResponse(
                 taxon.getDieta(),
                 taxon.getPaisCodigo(),
                 taxon.getPaisNome(),
+                taxon.getEstados(),
                 taxon.getSomArquivo(),
                 taxon.getSomNota(),
                 filhos

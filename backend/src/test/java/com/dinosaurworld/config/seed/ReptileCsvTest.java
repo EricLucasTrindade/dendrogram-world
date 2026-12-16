@@ -51,6 +51,23 @@ class ReptileCsvTest {
         assertEquals("Pteranodontidae", pteranodon.pai());
         assertEquals(Dieta.PISCIVORO, pteranodon.dieta());
         assertEquals("US", pteranodon.paisCodigo());
+        assertNull(pteranodon.estados());
+    }
+
+    @Test
+    void ler_estadosSoAceitaSiglasDeUf() throws Exception {
+        String csv = """
+                catalogo;nome;tipo;pai;dieta;pais_codigo;pais_nome;inicio_ma;fim_ma;status;idade;localidade;fonte;estados
+                AVES_BRASIL;Tinamus tao;SPECIES;Tinamus;ONIVORO;BR;Brasil;;;;;;cbro-2021;AC|AM|PA
+                AVES_BRASIL;Tinamus major;SPECIES;Tinamus;ONIVORO;BR;Brasil;;;;;;cbro-2021;Amazonas
+                AVES_BRASIL;Tinamus guttatus;SPECIES;Tinamus;ONIVORO;BR;Brasil;;;;;;cbro-2021;
+                """;
+        List<ReptileCsv.Linha> linhas = ReptileCsv.ler(new BufferedReader(new StringReader(csv)));
+
+        assertEquals(3, linhas.size());
+        assertEquals("AC|AM|PA", linhas.get(0).estados());
+        assertNull(linhas.get(1).estados());
+        assertNull(linhas.get(2).estados());
     }
 
     @Test

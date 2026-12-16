@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
  */
 
 const MODELO = "ZAHIROVIC2022";
-const UA = "dinosaur-world/0.1 (globo da ficha; litoral educativo)";
+const UA = "dendrogram-world/0.1 (globo da ficha; litoral educativo)";
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const destino = path.join(raiz, "frontend", "public", "mapas");
 const TOLERANCIA = 0.4;

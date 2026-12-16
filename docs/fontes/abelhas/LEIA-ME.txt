@@ -1,0 +1,36 @@
+Fontes para o catálogo de abelhas (não vão para o seed do Spring).
+
+Coloque aqui o CSV/Excel da lista, por exemplo:
+  lista-primaria.csv
+
+A lista que o sistema carrega fica em
+backend/src/main/resources/seed/abelhas-brasil.csv
+(sem duplicar espécie; um nó por binomial).
+
+Para gerar de novo a partir de lista-primaria.csv:
+  python gerar_seed_abelhas.py
+  (ou o gerador Node equivalente, se Python não estiver no PATH)
+
+Estados (créditos em CREDITOS.txt):
+  estados-gbif.csv   registros por UF, do GBIF (contagens brutas)
+
+Pipeline dos estados:
+  1. node coletar_estados_gbif.mjs   (consulta a API do GBIF)
+  2. node aplicar_no_seed.mjs        (grava estados e fonte no seed)
+
+gerar_seed_abelhas.py recria o seed sem estados: rode o passo 2 depois.
+
+nomes-populares.csv guarda nomes comuns e regiões da lista bruta.
+Não entra no banco.
+
+Imagens da ficha: Wikipedia e Wikimedia Commons ao vivo
+(ver CREDITOS.txt). Fotos do site Abelhas SF não são copiadas.
+
+Mapa na ficha: mesmo MapaEstadosBrasil das aves
+  frontend/public/mapas/brasil-estados.geojson  (malha IBGE mínima)
+
+Referências:
+  https://abelhassf.com.br/especies.html
+  https://www.gbif.org/
+  https://www.gov.br/icmbio (Portaria nº 665/2021)
+  https://commons.wikimedia.org/

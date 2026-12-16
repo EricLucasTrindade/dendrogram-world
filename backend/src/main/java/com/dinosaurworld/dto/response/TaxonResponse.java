@@ -17,6 +17,7 @@ public record TaxonResponse(
         Dieta dieta,
         String paisCodigo,
         String paisNome,
+        String estados,
         String somArquivo,
         String somNota
 ) {
@@ -32,6 +33,7 @@ public record TaxonResponse(
                 taxon.getDieta(),
                 taxon.getPaisCodigo(),
                 taxon.getPaisNome(),
+                taxon.getEstados(),
                 taxon.getSomArquivo(),
                 taxon.getSomNota()
         );

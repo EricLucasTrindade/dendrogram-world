@@ -1,4 +1,4 @@
-import { apiUrl } from "@/lib/api";
+import { apiUrl, publicoUrl } from "@/lib/api";
 
 export type Costa = {
   type: "FeatureCollection";
@@ -51,7 +51,7 @@ export function buscarCosta(fatia: number): Promise<Costa | null> {
     return existente;
   }
   const nome = String(fatia).padStart(3, "0");
-  const pendente = fetch(`/mapas/costa-${nome}.geojson`)
+  const pendente = fetch(publicoUrl(`/mapas/costa-${nome}.geojson`))
     .then((res) => (res.ok ? (res.json() as Promise<Costa>) : null))
     .catch(() => null);
   costas.set(fatia, pendente);

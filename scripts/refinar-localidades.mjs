@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
  * O backend precisa estar no ar, para ler os nomes abreviados das espécies.
  */
 
-const UA = "dinosaur-world/0.1 (globo da ficha; sitio educativo)";
+const UA = "dendrogram-world/0.1 (globo da ficha; sitio educativo)";
 const API = process.env.DINO_API || "http://localhost:8082";
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const paisesCsv = path.join(raiz, "backend", "src", "main", "resources", "enrichment", "genera-paises.csv");
