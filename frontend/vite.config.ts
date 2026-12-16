@@ -4,8 +4,8 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  // Site em usuario.github.io/dinosaur-world/ — sem isso o JS não carrega no Pages.
-  base: "/dinosaur-world/",
+  // Site em usuario.github.io/dendrogram-world/ — sem isso o JS não carrega no Pages.
+  base: "/dendrogram-world/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
