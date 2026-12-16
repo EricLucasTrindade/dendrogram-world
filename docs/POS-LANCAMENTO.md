@@ -74,9 +74,9 @@ Objetivo: o repositório público espelha o que roda no IntelliJ hoje.
 1. Confirme que o projeto **compila** no IntelliJ (`DinosaurWorldApplication`) com:
 
    ```
-   DB_URL=jdbc:postgresql://localhost:5545/dinosaurworld
-   DB_USER=dinosaurworld
-   DB_PASSWORD=dinosaurworld
+   DB_URL=jdbc:postgresql://localhost:5545/dendrogramworld
+   DB_USER=dendrogramworld
+   DB_PASSWORD=dendrogramworld
    ```
 
 2. Banco: na raiz do repositório `dendrogram-world/`:

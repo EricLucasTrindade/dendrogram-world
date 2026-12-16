@@ -7,22 +7,22 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: dinosaurworld-postgres
+    container_name: dendrogramworld-postgres
     environment:
-      POSTGRES_DB: dinosaurworld
-      POSTGRES_USER: dinosaurworld
-      POSTGRES_PASSWORD: dinosaurworld
+      POSTGRES_DB: dendrogramworld
+      POSTGRES_USER: dendrogramworld
+      POSTGRES_PASSWORD: dendrogramworld
     # Host usa 5545 para não colidir com o Postgres nativo (5432)
     # nem com o container do viagem-legal (5544).
     ports:
       - "5545:5432"
     volumes:
-      - dinosaurworld-pgdata:/var/lib/postgresql/data
+      - dendrogramworld-pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U dinosaurworld -d dinosaurworld"]
+      test: ["CMD-SHELL", "pg_isready -U dendrogramworld -d dendrogramworld"]
       interval: 10s
       timeout: 5s
       retries: 5
 
 volumes:
-  dinosaurworld-pgdata:
+  dendrogramworld-pgdata:
